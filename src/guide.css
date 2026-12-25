@@ -78,7 +78,18 @@
 @media(max-width:600px){.site-header nav a:nth-child(2){display:inline}.site-header nav{gap:9px}.site-header nav a{font-size:10px;white-space:nowrap}.site-header{gap:8px}.wordmark{font-size:15px}.brand-logo{width:34px;height:34px}.home-hero{gap:30px}.home-hero .hero-actions{align-items:flex-start}.hero-preview{width:100%}.preview-inner{padding:18px}.preview-logo{padding:12px}.home-hero .hero-content h1{font-size:clamp(48px,13vw,78px)}.workout-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.workout-tile{padding:10px;gap:8px}.workout-tile img{max-width:100%;height:auto;aspect-ratio:1}.workout-tile strong{font-size:14px;line-height:1.2}.workout-tile span,.workout-tile small{font-size:9px}.card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.machine-card{min-width:0}.machine-thumbnail{height:130px}.machine-thumbnail img{width:112px;height:112px}.machine-card .card-content h3{overflow-wrap:anywhere}.variation-tabs{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x mandatory}.variation-tabs button{flex:0 0 auto;scroll-snap-align:start}.guide-actions .button{min-height:44px}}
 
 /* Machine guide anatomy reference. The underlying illustration is original. */
-.muscle-panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,.85fr);gap:clamp(20px,4vw,62px);align-items:center;margin:24px 0 8px;padding:clamp(22px,4vw,54px);background:#fff9f4;border:1px solid #dacfc4;border-radius:18px}
+.muscle-panel {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) minmax(260px,.85fr);
+    gap: clamp(20px,4vw,62px);
+    align-items: center;
+    margin: 24px 0 8px;
+    padding: 20px 0;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
 .muscle-panel.pending{grid-template-columns:1fr}.muscle-panel.pending .muscle-copy{max-width:580px}
 .muscle-copy h2{font-size:clamp(30px,3.5vw,50px);line-height:1.04;margin:12px 0 22px}
 .muscle-focus{font-family:'Space Grotesk',sans-serif;font-size:clamp(20px,2.1vw,27px);font-weight:700;letter-spacing:-.04em;margin:0 0 7px}
@@ -101,36 +112,35 @@
 @media(max-width:360px){.site-header{padding:0 9px}.wordmark{font-size:13px}.site-header nav{gap:6px}.site-header nav a{font-size:9px}.brand-logo{width:30px;height:30px}.machine-card .card-content h3{font-size:14px}}
 /* Theme toggle button */
 .theme-toggle {
-    width: 48px;
-    height: 48px;
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
     border-radius: 50%;
     border: 1px solid rgba(0, 0, 0, 0.08);
     background: #f3f0e9;
     color: #171517;
-    display: flex;
+    display: inline-flex;
     align-items: center;
     justify-content: center;
-    font-size: 22px;
+    font-size: 18px;
+    padding: 0;
+    margin: 0;
     cursor: pointer;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
     transition: all 0.3s ease;
 }
 
 .theme-toggle:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
 }
+
 [data-theme="dark"] .theme-toggle {
     background: #292629;
     color: #ffffff;
     border-color: #454044;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
 }
 
-/* Dark theme - homepage sections */
-
-
-/* Dark theme - homepage and machine sections */
 
 [data-theme="dark"] .header-center {
     color: var(--muted);
@@ -178,7 +188,13 @@
     background: var(--panel);
     color: var(--ink);
 }
+[data-theme="dark"] .guide-hero h1 {
+    color: #ffffff;
+}
 
+[data-theme="dark"] .guide-hero h1 .period {
+    color: var(--coral);
+}
 [data-theme="dark"] .muscle-copy h2 {
     color: var(--ink);
 }
@@ -255,4 +271,45 @@
 
 [data-theme="dark"] .unit-id code {
     color: var(--ink);
+}
+[data-theme="dark"] .guide-hero {
+    color: #ffffff !important;
+}
+
+[data-theme="dark"] .guide-hero h1 {
+    color: #ffffff !important;
+}
+
+[data-theme="dark"] .guide-hero h1 .period {
+    color: var(--coral) !important;
+}
+[data-theme="dark"] .hero-content h1 {
+    color: #ffffff !important;
+}
+
+[data-theme="dark"] .hero-content h1 em {
+    color: #ffffff !important;
+}
+[data-theme="dark"] .muscle-panel {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+[data-theme="dark"] .guide-hero {
+    background: transparent !important;
+    color: #ffffff !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+[data-theme="dark"] .filter-chip.selected {
+    background: #3b3537 !important;
+    border-color: #66585b !important;
+    color: #ffffff !important;
+}
+[data-theme="dark"] .hero-content .eyebrow {
+    color: #ffffff !important;
+}
+
+[data-theme="dark"] .hero-content p {
+    color: #ffffff !important;
 }
